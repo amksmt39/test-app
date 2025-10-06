@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          test
+          課題1
         </a>
       </header>
     </div>
